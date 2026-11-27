@@ -1,0 +1,167 @@
+{
+  "Navigation": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "impact": "Impact",
+    "gallery": "Gallery",
+    "awards": "Awards",
+    "volunteer": "Volunteer",
+    "donate": "Donate",
+    "contact": "Contact",
+    "emergencyHelp": "Emergency Help",
+    "donateNow": "Donate Now"
+  },
+  "Hero": {
+    "title": "Serving Humanity with Compassion",
+    "subtitle": "Blood Donation • Animal Welfare • Child Welfare • Community Service",
+    "donateButton": "Donate Now",
+    "volunteerButton": "Become Volunteer",
+    "emergencyButton": "Emergency Help",
+    "scrollDown": "Scroll down to explore"
+  },
+  "About": {
+    "title": "About Our Organization",
+    "subtitle": "S.S Akshaya Seva Samithi",
+    "missionTitle": "Our Mission",
+    "missionText": "Serving humanity with compassion through social welfare, emergency assistance, blood donation, animal protection and community service. We believe in being the support system for those who have none.",
+    "founderTitle": "Message from the Founder",
+    "founderText": "S.S Akshaya Seva Samithi was built on a simple foundation: love and service. In moments of emergency, every second counts. Whether it is saving an animal on the street, securing blood for a patient, or giving a dignified farewell to an unclaimed body, we stand ready to serve 24/7.",
+    "registration": "Registration No: 26/2020",
+    "openHours": "Serving 24 Hours / 365 Days"
+  },
+  "Impact": {
+    "title": "Our Collective Impact",
+    "subtitle": "The numbers speak of the lives touched and rescued by our supporters.",
+    "years": "Years of Service",
+    "lives": "Lives Impacted",
+    "drives": "Blood Donation Drives",
+    "animals": "Animals Rescued",
+    "children": "Children Supported",
+    "volunteers": "Active Volunteers"
+  },
+  "Services": {
+    "title": "What We Do",
+    "subtitle": "Empowering communities and saving lives through our diverse humanitarian programs.",
+    "blood": {
+      "title": "Blood Donation Drives",
+      "desc": "Organizing emergency drives and keeping a direct directory of active donors to save lives instantly."
+    },
+    "animal": {
+      "title": "Animal Rescue & Welfare",
+      "desc": "Responding to distress calls for stray animals, feeding daily, and administering medical care."
+    },
+    "child": {
+      "title": "Child & Orphan Support",
+      "desc": "Providing education kits, nutritional food, and health check-ups to underprivileged children."
+    },
+    "unclaimed": {
+      "title": "Unclaimed Body Services",
+      "desc": "Performing respectful final rites for unclaimed bodies, honoring humanity in their last journey."
+    },
+    "emergency": {
+      "title": "Emergency Assistance",
+      "desc": "Disaster relief, food supplies, and prompt 24/7 medical transit support in crucial hours."
+    },
+    "community": {
+      "title": "Community Welfare",
+      "desc": "Distributing food packets, supporting local shelters, and promoting sanitation and welfare."
+    }
+  },
+  "Gallery": {
+    "title": "Glimpses of Hope",
+    "subtitle": "Moments of care, action, and recognition captured from our daily activities.",
+    "filter": {
+      "all": "All Activities",
+      "animals": "Animal Welfare",
+      "blood": "Blood Drives",
+      "food": "Food Distribution",
+      "awards": "Awards & Events"
+    },
+    "lightboxClose": "Close"
+  },
+  "Awards": {
+    "title": "Awards & Recognition",
+    "subtitle": "Our humble services have been honored by leaders and institutions.",
+    "card1": {
+      "title": "Government Recognition Ceremony",
+      "desc": "Awarded by Deputy CM Pawan Kalyan Garu for outstanding stray animal rescue and humanitarian services in Andhra Pradesh."
+    },
+    "card2": {
+      "title": "Best Social Welfare NGO",
+      "desc": "Recognized by local district authorities in Kadapa for unclaimed body services and emergency blood donation drives."
+    },
+    "card3": {
+      "title": "COVID-19 Frontline Service Award",
+      "desc": "Honored for distribution of free food, mask sanitation, and helping coordinate emergency oxygen during the pandemic."
+    }
+  },
+  "Volunteer": {
+    "title": "Join as a Volunteer",
+    "subtitle": "Be the change you want to see. Bring your hands and heart to serve the needy.",
+    "form": {
+      "name": "Full Name",
+      "phone": "Phone Number",
+      "email": "Email Address",
+      "occupation": "Occupation",
+      "skills": "Skills / Area of Interest",
+      "skillsPlaceholder": "e.g., Animal care, Blood coordination, Admin",
+      "availability": "Availability",
+      "availabilityPlaceholder": "e.g., Weekends, Emergency calls",
+      "message": "Message (Optional)",
+      "submit": "Submit Application",
+      "submitting": "Submitting...",
+      "successTitle": "Thank You!",
+      "successDesc": "Your volunteer application has been received successfully. Our team will reach out to you shortly."
+    }
+  },
+  "Donate": {
+    "title": "Support Our Cause",
+    "subtitle": "Your contribution ensures that an animal gets fed, a child goes to school, and lives are saved.",
+    "whyTitle": "Why Donate to Us?",
+    "whyDesc": "S.S Akshaya Seva Samithi operates transparently. Every single rupee goes directly towards medical aid, fodder, feeding programs, and emergency blood services.",
+    "impactCard1Title": "Feed Stray Animals",
+    "impactCard1Desc": "Provides green grass and fodder to rescued cows and street dogs for a whole week.",
+    "impactCard2Title": "Sponsor a Child's Education",
+    "impactCard2Desc": "Covers books, school bags, and learning material for underprivileged orphans.",
+    "impactCard3Title": "Fund Emergency Blood Drives",
+    "impactCard3Desc": "Helps cover testing kits, storage boxes, and transport for blood donation camps.",
+    "paymentDetails": "Bank Transfer Details",
+    "bankName": "Bank Name",
+    "accountHolder": "Account Holder",
+    "accountNumber": "Account Number",
+    "ifscCode": "IFSC Code",
+    "upiId": "UPI ID",
+    "scanQr": "Scan QR Code to Pay via UPI",
+    "qrAlt": "SS Akshaya Seva Samithi UPI QR Code",
+    "faqTitle": "Frequently Asked Questions",
+    "faq1Q": "Is my donation tax-exempt?",
+    "faq1A": "Yes, we are registered NGO under 26/2020. Donations are eligible for tax deductions as per local laws. A receipt will be sent to your email.",
+    "faq2Q": "Can I donate in kind (food, medicine)?",
+    "faq2A": "Absolutely! We accept animal feed, medicine, children books, and medical gear. Please contact us via phone to coordinate the pick-up.",
+    "faq3Q": "How do you ensure transparency?",
+    "faq3A": "We publish our annual utility logs and invite audits. Supporters are always welcome to visit our shelters and camps to see our activities first-hand."
+  },
+  "Contact": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch for emergencies, support, or feedback. We are available 24/7.",
+    "office": "Office Address",
+    "phone": "Phone Number",
+    "email": "Email Address",
+    "hours": "Office Hours",
+    "hoursVal": "Open 24 Hours / 365 Days",
+    "emergencyContact": "Emergency Helpline",
+    "formTitle": "Quick Message",
+    "formName": "Your Name",
+    "formEmail": "Your Email",
+    "formMessage": "Message",
+    "formSend": "Send Message",
+    "formSuccess": "Thank you! Your message has been sent successfully."
+  },
+  "Footer": {
+    "desc": "Serving humanity with compassion. Regd No: 26/2020. Helping hands, caring hearts, always ready to protect life.",
+    "quickLinks": "Quick Links",
+    "ourServices": "Our Services",
+    "rights": "All rights reserved."
+  }
+}
